@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-24T02:17:42.198779+00:00",
+  "generatedAt": "2026-11-25T02:18:46.964672+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261117-utf8.zip",
-  "totalProducts": 17253,
+  "resource": "decisionamm-intrant-format-csv-20261124-utf8.zip",
+  "totalProducts": 17257,
   "abCount": 558,
   "biocontrolCount": 635,
   "products": [
@@ -22821,6 +22821,17 @@
       "usageCount": 0
     },
     {
+      "amm": "2260593",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "5000014",
       "name": "MICROTHIOL",
       "tradeNames": [],
@@ -25356,7 +25367,7 @@
       "ab": true,
       "biocontrol": true,
       "originAmm": "",
-      "usageCount": 164
+      "usageCount": 190
     },
     {
       "amm": "2180651",
@@ -25670,7 +25681,6 @@
       "amm": "7700216",
       "name": "MICROTHIOL SPECIAL LIQUIDE",
       "tradeNames": [
-        "CATZO SC",
         "SULTOX FLUIDE LD",
         "MICROSOFRAL SC",
         "PENNTHIOL LIQUIDE",
@@ -25679,7 +25689,8 @@
         "PENNTHIOL RAINFREE",
         "THIOPRON RAINFREE",
         "CITROTHIOL RAINFREE",
-        "PLANTISOUFRE"
+        "PLANTISOUFRE",
+        "CATZO SC"
       ],
       "status": "",
       "function": "Fongicide | Acaricide",
@@ -26173,10 +26184,10 @@
       "amm": "2150417",
       "name": "DIPEL DF JARDIN",
       "tradeNames": [
-        "BACTOSPEINE DF JARDIN",
-        "BACTURA DF JARDIN",
         "SCUTELLO DF JARDIN",
-        "BACIVERS DF JARDIN"
+        "BACIVERS DF JARDIN",
+        "BACTOSPEINE DF JARDIN",
+        "BACTURA DF JARDIN"
       ],
       "status": "",
       "function": "Insecticide",
@@ -31261,7 +31272,10 @@
     {
       "amm": "2160967",
       "name": "DORMIR",
-      "tradeNames": [],
+      "tradeNames": [
+        "1",
+        "4SIGHT"
+      ],
       "status": "",
       "function": "Régulateur de croissance",
       "ab": false,
@@ -122156,10 +122170,10 @@
       "amm": "2190509",
       "name": "REVYSTAR",
       "tradeNames": [
-        "LENVYOR",
         "MYRESA",
         "AMPLITUDE",
-        "SULKY"
+        "SULKY",
+        "LENVYOR"
       ],
       "status": "",
       "function": "Fongicide",
@@ -123366,7 +123380,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 9
+      "usageCount": 35
     },
     {
       "amm": "2000195",
@@ -123477,6 +123491,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 6
+    },
+    {
+      "amm": "2260260",
+      "name": "SI 4923",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 10
     },
     {
       "amm": "8600671",
@@ -137146,7 +137171,9 @@
       "name": "CLAYTON EL NINO SC",
       "tradeNames": [
         "LEVANTER",
-        "ETESIAN"
+        "ETESIAN",
+        "VELTRIX",
+        "DIFSTAR"
       ],
       "status": "",
       "function": "Herbicide",
@@ -138965,6 +138992,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 4
+    },
+    {
+      "amm": "2260362",
+      "name": "DEDALUS",
+      "tradeNames": [],
+      "status": "",
+      "function": "Herbicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 24
     },
     {
       "amm": "2170870",
@@ -145625,7 +145663,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 2
+      "usageCount": 22
     },
     {
       "amm": "8600053",
@@ -147150,7 +147188,9 @@
         "RIVAL II",
         "DEFENSA PLUS",
         "SHADOW PLUS",
-        "DEVIT POWER"
+        "DEVIT POWER",
+        "SITRIN",
+        "RANGER"
       ],
       "status": "",
       "function": "Herbicide",
@@ -156666,7 +156706,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 7
+      "usageCount": 8
     },
     {
       "amm": "9900411",
@@ -162367,7 +162407,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 0
+      "usageCount": 8
     },
     {
       "amm": "9900412",
@@ -172033,10 +172073,6 @@
       "amm": "8900564",
       "name": "MAVRIK FLO",
       "tradeNames": [
-        "MAVRIK SMART",
-        "TALITA UP",
-        "KLARTAN",
-        "KLARTAN UP",
         "KLARTAN SMART",
         "TALITA SMART",
         "TALITA",
@@ -172044,7 +172080,12 @@
         "KLARTAN L.I.F.E",
         "TALITA L.I.F.E",
         "MAVRIK UP",
-        "EVURE"
+        "EVURE",
+        "MAVRIK SMART",
+        "TALITA UP",
+        "KLARTAN",
+        "KLARTAN UP",
+        "FLUWAN"
       ],
       "status": "",
       "function": "Insecticide",
@@ -175402,6 +175443,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 28
+    },
+    {
+      "amm": "2260488",
+      "name": "TEPPEKI ULTRA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 29
     },
     {
       "amm": "9000821",
