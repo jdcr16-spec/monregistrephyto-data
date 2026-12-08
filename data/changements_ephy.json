@@ -1,9 +1,150 @@
 {
-  "generatedAt": "2026-12-07T02:31:34.353489+00:00",
-  "addedCount": 0,
-  "modifiedCount": 0,
+  "generatedAt": "2026-12-08T02:32:10.511342+00:00",
+  "addedCount": 9,
+  "modifiedCount": 4,
   "removedCount": 0,
-  "added": [],
-  "modified": [],
+  "added": [
+    {
+      "amm": "2260363",
+      "name": "NAFITIO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 9
+    },
+    {
+      "amm": "2260384",
+      "name": "NOCORON 35 WG",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 18
+    },
+    {
+      "amm": "2260533",
+      "name": "RECITAL",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
+      "amm": "2260538",
+      "name": "VITORNA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
+      "amm": "2260578",
+      "name": "LUNA DUO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 6
+    },
+    {
+      "amm": "2260632",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260633",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260638",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260639",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    }
+  ],
+  "modified": [
+    {
+      "amm": "1190122",
+      "name": "FONGIBACTER",
+      "changes": {
+        "function": {
+          "before": "Préparation bactérienne",
+          "after": "Matière fertilisante"
+        }
+      }
+    },
+    {
+      "amm": "1190630",
+      "name": "VG PROTEC",
+      "changes": {
+        "function": {
+          "before": "Préparation bactérienne",
+          "after": "Matière fertilisante"
+        }
+      }
+    },
+    {
+      "amm": "2170434",
+      "name": "RAK 3+4",
+      "changes": {
+        "biocontrol": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "amm": "8300063",
+      "name": "ACTIOL",
+      "changes": {
+        "usageCount": {
+          "before": 9,
+          "after": 10
+        }
+      }
+    }
+  ],
   "removedFromDataset": []
 }

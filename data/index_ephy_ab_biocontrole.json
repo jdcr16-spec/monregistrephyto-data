@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T02:15:45.660408+00:00",
+  "generatedAt": "2026-12-08T02:18:08.349545+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261124-utf8.zip",
-  "totalProducts": 17257,
+  "resource": "decisionamm-intrant-format-csv-20261207-utf8.zip",
+  "totalProducts": 17266,
   "abCount": 558,
-  "biocontrolCount": 635,
+  "biocontrolCount": 634,
   "products": [
     {
       "amm": "2190737",
@@ -22832,6 +22832,50 @@
       "usageCount": 0
     },
     {
+      "amm": "2260632",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260633",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260638",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "2260639",
+      "name": "",
+      "tradeNames": [],
+      "status": "AUTORISE",
+      "function": "",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "5000014",
       "name": "MICROTHIOL",
       "tradeNames": [],
@@ -23757,17 +23801,6 @@
       "usageCount": 1
     },
     {
-      "amm": "2170434",
-      "name": "RAK 3+4",
-      "tradeNames": [],
-      "status": "",
-      "function": "Attractif phéromone (confusion sexuelle)",
-      "ab": true,
-      "biocontrol": true,
-      "originAmm": "",
-      "usageCount": 4
-    },
-    {
       "amm": "2140146",
       "name": "RAK 3 SUPER",
       "tradeNames": [],
@@ -23961,15 +23994,15 @@
       "name": "ACTIOL",
       "tradeNames": [
         "FAETON SC",
-        "STARTUP",
-        "DARTAGNAN"
+        "DARTAGNAN",
+        "STARTUP"
       ],
       "status": "",
       "function": "Fongicide",
       "ab": true,
       "biocontrol": true,
       "originAmm": "",
-      "usageCount": 9
+      "usageCount": 10
     },
     {
       "amm": "8000350",
@@ -28102,6 +28135,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 1
+    },
+    {
+      "amm": "2170434",
+      "name": "RAK 3+4",
+      "tradeNames": [],
+      "status": "",
+      "function": "Attractif phéromone (confusion sexuelle)",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
     },
     {
       "amm": "2090133",
@@ -105266,7 +105310,9 @@
     {
       "amm": "1180459",
       "name": "ROOTER",
-      "tradeNames": [],
+      "tradeNames": [
+        "VITALROOT"
+      ],
       "status": "",
       "function": "Engrais",
       "ab": false,
@@ -112173,7 +112219,10 @@
     {
       "amm": "2260253",
       "name": "ELANVY",
-      "tradeNames": [],
+      "tradeNames": [
+        "IMPELOS",
+        "PIOTROL"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -113571,10 +113620,10 @@
       "amm": "8900620",
       "name": "FOLPAN SC",
       "tradeNames": [
-        "MULTIVO 500SC",
-        "AXENTUM 500SC",
         "FOLTANE FL",
-        "TAMOUZ"
+        "TAMOUZ",
+        "MULTIVO 500SC",
+        "AXENTUM 500SC"
       ],
       "status": "",
       "function": "Fongicide",
@@ -117052,8 +117101,8 @@
         "DYLEM",
         "ELYT",
         "POPKORN",
-        "YOCA",
-        "FENYR"
+        "FENYR",
+        "YOCA"
       ],
       "status": "",
       "function": "Fongicide",
@@ -117128,6 +117177,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 14
+    },
+    {
+      "amm": "2260578",
+      "name": "LUNA DUO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 6
     },
     {
       "amm": "2160008",
@@ -118311,7 +118371,9 @@
     {
       "amm": "2260297",
       "name": "MIKAL ZETA",
-      "tradeNames": [],
+      "tradeNames": [
+        "KILIM ZETA"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -118801,6 +118863,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 3
+    },
+    {
+      "amm": "2260363",
+      "name": "NAFITIO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 9
     },
     {
       "amm": "2090017",
@@ -121906,6 +121979,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 36
+    },
+    {
+      "amm": "2260533",
+      "name": "RECITAL",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
     },
     {
       "amm": "2060127",
@@ -125432,7 +125516,8 @@
       "amm": "2140051",
       "name": "SYSTIVA",
       "tradeNames": [
-        "SOLEGRI XS"
+        "SOLEGRI XS",
+        "PRISISTO"
       ],
       "status": "",
       "function": "Fongicide",
@@ -127640,6 +127725,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 3
+    },
+    {
+      "amm": "2260538",
+      "name": "VITORNA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
     },
     {
       "amm": "2060050",
@@ -146286,7 +146382,8 @@
       "name": "HARMONY M SX",
       "tradeNames": [
         "MILLENIUM MAX SX",
-        "CONCERT SX"
+        "CONCERT SX",
+        "PRESITE ULTRA SX"
       ],
       "status": "",
       "function": "Herbicide",
@@ -151880,7 +151977,8 @@
       "amm": "2130164",
       "name": "MONSOON ACTIVE",
       "tradeNames": [
-        "MONDINE"
+        "MONDINE",
+        "MONILYS"
       ],
       "status": "",
       "function": "Herbicide",
@@ -172463,6 +172561,17 @@
       "usageCount": 14
     },
     {
+      "amm": "2260384",
+      "name": "NOCORON 35 WG",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 18
+    },
+    {
       "amm": "9200135",
       "name": "NOCTHRINE",
       "tradeNames": [],
@@ -179406,6 +179515,7 @@
       "amm": "1200438",
       "name": "EXPONAN",
       "tradeNames": [
+        "TUBER MAX",
         "WALLIS NEO"
       ],
       "status": "",
@@ -180175,6 +180285,19 @@
       "usageCount": 0
     },
     {
+      "amm": "1190122",
+      "name": "FONGIBACTER",
+      "tradeNames": [
+        "CITYFLORE"
+      ],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "1200070",
       "name": "FORMULE RZS",
       "tradeNames": [
@@ -180516,7 +180639,10 @@
     {
       "amm": "6230791",
       "name": "GREEN BOOSTER",
-      "tradeNames": [],
+      "tradeNames": [
+        "RE.SERRE",
+        "RE.BOOST"
+      ],
       "status": "",
       "function": "Matière fertilisante",
       "ab": false,
@@ -185334,6 +185460,17 @@
       "usageCount": 0
     },
     {
+      "amm": "1190630",
+      "name": "VG PROTEC",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "1210736",
       "name": "VIGOR NK",
       "tradeNames": [],
@@ -190113,19 +190250,6 @@
       "usageCount": 0
     },
     {
-      "amm": "1190122",
-      "name": "FONGIBACTER",
-      "tradeNames": [
-        "CITYFLORE"
-      ],
-      "status": "",
-      "function": "Préparation bactérienne",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 0
-    },
-    {
       "amm": "1190425",
       "name": "FREE N 25",
       "tradeNames": [],
@@ -190487,17 +190611,6 @@
     {
       "amm": "1190494",
       "name": "THYL121L",
-      "tradeNames": [],
-      "status": "",
-      "function": "Préparation bactérienne",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 0
-    },
-    {
-      "amm": "1190630",
-      "name": "VG PROTEC",
       "tradeNames": [],
       "status": "",
       "function": "Préparation bactérienne",
