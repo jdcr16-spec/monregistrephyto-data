@@ -1,6 +1,6 @@
-Génération : 2026-12-09T02:16:27.314083+00:00
-Produits : 17266
-AB : 558
+Génération : 2026-12-10T02:18:53.934965+00:00
+Produits : 17277
+AB : 559
 Biocontrôle : 634
 
 AGRITISAN | AMM=2190737 | AB=True | biocontrole=True | fonction=Fongicide | origine=2171200 | usages=44

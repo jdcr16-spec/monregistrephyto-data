@@ -1,11 +1,11 @@
-Génération : 2026-12-09T02:16:40.516029+00:00
+Génération : 2026-12-10T02:19:08.244613+00:00
 Produits autorisés : 1782
-Usages autorisés : 18705
-ZNT extraites : 15695
-Répartition ZNT : {5: 10912, 20: 3620, 50: 1141, 100: 22}
-DSR explicites : 2589
-Répartition DSR explicites : {5: 311, 10: 2101, 20: 158, 100: 19}
-DRE disponibles : 18705
-Répartition DRE : {6: 4940, 8: 3958, 24: 3187, 48: 6620}
-Usages sans ZNT : 3010
-Usages sans DSR explicite : 16116
+Usages autorisés : 18726
+ZNT extraites : 15709
+Répartition ZNT : {5: 10929, 20: 3617, 50: 1141, 100: 22}
+DSR explicites : 2583
+Répartition DSR explicites : {5: 316, 10: 2090, 20: 158, 100: 19}
+DRE disponibles : 18726
+Répartition DRE : {6: 4922, 8: 4001, 24: 3183, 48: 6620}
+Usages sans ZNT : 3017
+Usages sans DSR explicite : 16143

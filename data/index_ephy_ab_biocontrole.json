@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T02:16:27.314083+00:00",
+  "generatedAt": "2026-12-10T02:18:53.934965+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261207-utf8.zip",
-  "totalProducts": 17266,
-  "abCount": 558,
+  "resource": "decisionamm-intrant-format-csv-20261209-utf8.zip",
+  "totalProducts": 17277,
+  "abCount": 559,
   "biocontrolCount": 634,
   "products": [
     {
@@ -26169,7 +26169,7 @@
       "ab": true,
       "biocontrol": true,
       "originAmm": "",
-      "usageCount": 70
+      "usageCount": 90
     },
     {
       "amm": "2030175",
@@ -29017,6 +29017,17 @@
       "usageCount": 12
     },
     {
+      "amm": "2260139",
+      "name": "ATILLA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 2
+    },
+    {
       "amm": "2171331",
       "name": "AZATIN",
       "tradeNames": [],
@@ -29789,7 +29800,9 @@
     {
       "amm": "2190316",
       "name": "FBR-C",
-      "tradeNames": [],
+      "tradeNames": [
+        "RESIVANTA"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -110891,6 +110904,17 @@
       "usageCount": 4
     },
     {
+      "amm": "2260385",
+      "name": "CYMAN",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 1
+    },
+    {
       "amm": "2120067",
       "name": "CYMBAL 45",
       "tradeNames": [
@@ -117423,7 +117447,10 @@
     {
       "amm": "2250129",
       "name": "MAGNUM SC",
-      "tradeNames": [],
+      "tradeNames": [
+        "IXOS GOLD",
+        "MAGNUM XTRA"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -120919,7 +120946,11 @@
     {
       "amm": "2250547",
       "name": "PROBE",
-      "tradeNames": [],
+      "tradeNames": [
+        "HAVILAND",
+        "JODEL",
+        "BIXPRO"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -121071,6 +121102,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 41
+    },
+    {
+      "amm": "2260629",
+      "name": "PROFI MANDI 250 SC",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 23
     },
     {
       "amm": "2210452",
@@ -122649,7 +122691,9 @@
     {
       "amm": "2260133",
       "name": "ROUGIR",
-      "tradeNames": [],
+      "tradeNames": [
+        "DELVARA"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -136691,11 +136735,11 @@
       "amm": "9100296",
       "name": "CHARDOL 600",
       "tradeNames": [
-        "U 600 D",
-        "U 46 PRO",
         "U 600 PRO",
         "DICOPUR 600",
-        "SPECIAL LISERONS CHARDONS EV"
+        "SPECIAL LISERONS CHARDONS EV",
+        "U 600 D",
+        "U 46 PRO"
       ],
       "status": "",
       "function": "Herbicide",
@@ -177361,7 +177405,9 @@
     {
       "amm": "1240748",
       "name": "AGRICELLS GROWTH OD SEED",
-      "tradeNames": [],
+      "tradeNames": [
+        "PHEBUS"
+      ],
       "status": "",
       "function": "Matière fertilisante",
       "ab": false,
@@ -177752,6 +177798,17 @@
     {
       "amm": "1000046",
       "name": "AMINOCAT",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "1260596",
+      "name": "AMINOCAT 10",
       "tradeNames": [],
       "status": "",
       "function": "Matière fertilisante",
@@ -180862,6 +180919,17 @@
       "usageCount": 0
     },
     {
+      "amm": "1260600",
+      "name": "HOMEOFORCE",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "1200860",
       "name": "HPV",
       "tradeNames": [],
@@ -183735,6 +183803,28 @@
       "usageCount": 0
     },
     {
+      "amm": "1260610",
+      "name": "RAYKAT GROWTH",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "1260603",
+      "name": "RAYKAT START",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "1180552",
       "name": "REGULCO",
       "tradeNames": [],
@@ -184732,6 +184822,17 @@
     {
       "amm": "1210921",
       "name": "TALETE",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "1260606",
+      "name": "TAMARACK",
       "tradeNames": [],
       "status": "",
       "function": "Matière fertilisante",
@@ -186420,6 +186521,17 @@
       "usageCount": 0
     },
     {
+      "amm": "6260597",
+      "name": "BOOSTEA13",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante | Additif agronomique au sens de la norme NF U44-204",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
       "amm": "1190336",
       "name": "EAUBIMER",
       "tradeNames": [],
@@ -186433,6 +186545,17 @@
     {
       "amm": "6260468",
       "name": "OLIXIR",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante | Additif agronomique au sens de la norme NF U44-204",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "1260604",
+      "name": "RESID MG+",
       "tradeNames": [],
       "status": "",
       "function": "Matière fertilisante | Additif agronomique au sens de la norme NF U44-204",
@@ -186477,6 +186600,17 @@
     {
       "amm": "1250675",
       "name": "AGROSIL LR3",
+      "tradeNames": [],
+      "status": "",
+      "function": "Matière fertilisante | Additif au sens de la norme NF U44-551",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 0
+    },
+    {
+      "amm": "1260605",
+      "name": "RETENTIS",
       "tradeNames": [],
       "status": "",
       "function": "Matière fertilisante | Additif au sens de la norme NF U44-551",
