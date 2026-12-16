@@ -1,9 +1,54 @@
 {
-  "generatedAt": "2026-12-15T02:31:07.467322+00:00",
-  "addedCount": 0,
+  "generatedAt": "2026-12-16T02:30:08.459827+00:00",
+  "addedCount": 4,
   "modifiedCount": 0,
   "removedCount": 0,
-  "added": [],
+  "added": [
+    {
+      "amm": "2260234",
+      "name": "TUTAVIR",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 6
+    },
+    {
+      "amm": "2260353",
+      "name": "FAZOR FLO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Régulateur de croissance",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
+      "amm": "2260430",
+      "name": "VIGGA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Nématicide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 1
+    },
+    {
+      "amm": "2260508",
+      "name": "ARVALIN",
+      "tradeNames": [],
+      "status": "",
+      "function": "Rodenticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 1
+    }
+  ],
   "modified": [],
   "removedFromDataset": []
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T02:19:53.911482+00:00",
+  "generatedAt": "2026-12-16T02:18:11.119993+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261209-utf8.zip",
-  "totalProducts": 17277,
-  "abCount": 559,
+  "resource": "decisionamm-intrant-format-csv-20261215-utf8.zip",
+  "totalProducts": 17281,
+  "abCount": 561,
   "biocontrolCount": 634,
   "products": [
     {
@@ -29336,6 +29336,17 @@
       "usageCount": 6
     },
     {
+      "amm": "2260234",
+      "name": "TUTAVIR",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 6
+    },
+    {
       "amm": "2160434",
       "name": "BELPROIL-A",
       "tradeNames": [],
@@ -29396,6 +29407,17 @@
       "tradeNames": [],
       "status": "",
       "function": "Molluscicide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 1
+    },
+    {
+      "amm": "2260430",
+      "name": "VIGGA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Nématicide",
       "ab": true,
       "biocontrol": false,
       "originAmm": "",
@@ -109676,7 +109698,9 @@
       "tradeNames": [
         "STROBIAZ",
         "TONAZ",
-        "OZARK"
+        "OZARK",
+        "NEORT",
+        "NENORTH"
       ],
       "status": "",
       "function": "Fongicide",
@@ -191726,6 +191750,17 @@
       "usageCount": 9
     },
     {
+      "amm": "2260353",
+      "name": "FAZOR FLO",
+      "tradeNames": [],
+      "status": "",
+      "function": "Régulateur de croissance",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
       "amm": "8400425",
       "name": "FAZOR STAR",
       "tradeNames": [
@@ -192970,6 +193005,17 @@
       "biocontrol": false,
       "originAmm": "",
       "usageCount": 0
+    },
+    {
+      "amm": "2260508",
+      "name": "ARVALIN",
+      "tradeNames": [],
+      "status": "",
+      "function": "Rodenticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 1
     },
     {
       "amm": "2260188",

@@ -1,4 +1,9 @@
-Mise à jour : 2026-12-15T02:31:07.467322+00:00
-Ajoutés : 0
+Mise à jour : 2026-12-16T02:30:08.459827+00:00
+Ajoutés : 4
 Modifiés : 0
 Absents du nouveau jeu : 0
+
+AJOUT | 2260234 | TUTAVIR
+AJOUT | 2260353 | FAZOR FLO
+AJOUT | 2260430 | VIGGA
+AJOUT | 2260508 | ARVALIN
