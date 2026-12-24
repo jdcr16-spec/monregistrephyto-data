@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T02:20:10.447150+00:00",
+  "generatedAt": "2026-12-24T02:19:24.880655+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261215-utf8.zip",
-  "totalProducts": 17281,
-  "abCount": 561,
+  "resource": "decisionamm-intrant-format-csv-20261223-utf8.zip",
+  "totalProducts": 17286,
+  "abCount": 562,
   "biocontrolCount": 634,
   "products": [
     {
@@ -28674,6 +28674,17 @@
       "usageCount": 33
     },
     {
+      "amm": "2260180",
+      "name": "LICIOLE SC",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": true,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
       "amm": "2180671",
       "name": "LIMPIC 124 SC",
       "tradeNames": [
@@ -29382,7 +29393,13 @@
     {
       "amm": "2260256",
       "name": "ACTIMALT IRONMAX",
-      "tradeNames": [],
+      "tradeNames": [
+        "ACTIMALT MUSICA",
+        "ACTIMALT FAUCON",
+        "ACTIMALT MG",
+        "ACTIMALT MAGISEM",
+        "ACTIMALT FAST"
+      ],
       "status": "",
       "function": "Molluscicide",
       "ab": true,
@@ -29393,7 +29410,9 @@
     {
       "amm": "2260267",
       "name": "ACTIMALT LUCIO",
-      "tradeNames": [],
+      "tradeNames": [
+        "ACTIMALT FLASH"
+      ],
       "status": "",
       "function": "Molluscicide",
       "ab": true,
@@ -29404,7 +29423,9 @@
     {
       "amm": "2260268",
       "name": "ACTIMALT SUNBO",
-      "tradeNames": [],
+      "tradeNames": [
+        "ACTIMALT PERSIST"
+      ],
       "status": "",
       "function": "Molluscicide",
       "ab": true,
@@ -109710,6 +109731,17 @@
       "usageCount": 42
     },
     {
+      "amm": "2260532",
+      "name": "CLAYTON SURINAM",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 4
+    },
+    {
       "amm": "2240569",
       "name": "CLAYTON TEBUCON",
       "tradeNames": [
@@ -112298,10 +112330,10 @@
       "amm": "2160617",
       "name": "ELATUS PLUS",
       "tradeNames": [
-        "TESANTO",
         "VELOGY PLUS",
         "APROVIA PLUS",
         "PUPPLEAN",
+        "TESANTO",
         "KAVATUR"
       ],
       "status": "",
@@ -115348,7 +115380,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 12
+      "usageCount": 0
     },
     {
       "amm": "2010058",
@@ -138569,7 +138601,8 @@
       "name": "CREDIT XTREME",
       "tradeNames": [
         "AMEGA XTREME",
-        "DUALYS"
+        "DUALYS",
+        "BINARYS"
       ],
       "status": "",
       "function": "Herbicide",
@@ -150549,6 +150582,17 @@
       "usageCount": 6
     },
     {
+      "amm": "2260642",
+      "name": "LS MESOIODO 10 OD",
+      "tradeNames": [],
+      "status": "",
+      "function": "Herbicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 3
+    },
+    {
       "amm": "2240555",
       "name": "LS METSULF 200",
       "tradeNames": [
@@ -155829,8 +155873,9 @@
       "amm": "8900681",
       "name": "PROWL 400",
       "tradeNames": [
+        "PROWL EXPERT",
         "FORKA",
-        "PROWL EXPERT"
+        "TAUPEDO"
       ],
       "status": "",
       "function": "Herbicide",
@@ -162384,6 +162429,17 @@
       "usageCount": 2
     },
     {
+      "amm": "2260485",
+      "name": "THALIA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Herbicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 8
+    },
+    {
       "amm": "9900089",
       "name": "TICKET",
       "tradeNames": [],
@@ -163898,7 +163954,7 @@
       "ab": false,
       "biocontrol": false,
       "originAmm": "",
-      "usageCount": 10
+      "usageCount": 6
     },
     {
       "amm": "9000680",
@@ -172640,6 +172696,17 @@
       "usageCount": 18
     },
     {
+      "amm": "2260483",
+      "name": "NOCORON SC",
+      "tradeNames": [],
+      "status": "",
+      "function": "Insecticide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 14
+    },
+    {
       "amm": "9200135",
       "name": "NOCTHRINE",
       "tradeNames": [],
@@ -178162,9 +178229,9 @@
       "amm": "1190710",
       "name": "AXIOMA CEREALES",
       "tradeNames": [
-        "ELIXIR CEREALES",
         "PARADE CEREALES",
-        "RÊVOLT CEREALES"
+        "RÊVOLT CEREALES",
+        "ELIXIR CEREALES"
       ],
       "status": "",
       "function": "Matière fertilisante",
