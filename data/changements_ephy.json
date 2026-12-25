@@ -1,86 +1,9 @@
 {
-  "generatedAt": "2026-12-24T02:30:36.561146+00:00",
-  "addedCount": 5,
-  "modifiedCount": 2,
+  "generatedAt": "2026-12-25T02:33:47.254128+00:00",
+  "addedCount": 0,
+  "modifiedCount": 0,
   "removedCount": 0,
-  "added": [
-    {
-      "amm": "2260180",
-      "name": "LICIOLE SC",
-      "tradeNames": [],
-      "status": "",
-      "function": "Fongicide",
-      "ab": true,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 4
-    },
-    {
-      "amm": "2260483",
-      "name": "NOCORON SC",
-      "tradeNames": [],
-      "status": "",
-      "function": "Insecticide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 14
-    },
-    {
-      "amm": "2260485",
-      "name": "THALIA",
-      "tradeNames": [],
-      "status": "",
-      "function": "Herbicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 8
-    },
-    {
-      "amm": "2260532",
-      "name": "CLAYTON SURINAM",
-      "tradeNames": [],
-      "status": "",
-      "function": "Fongicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 4
-    },
-    {
-      "amm": "2260642",
-      "name": "LS MESOIODO 10 OD",
-      "tradeNames": [],
-      "status": "",
-      "function": "Herbicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 3
-    }
-  ],
-  "modified": [
-    {
-      "amm": "2170035",
-      "name": "TURBAN",
-      "changes": {
-        "usageCount": {
-          "before": 10,
-          "after": 6
-        }
-      }
-    },
-    {
-      "amm": "2230736",
-      "name": "IMPERIS",
-      "changes": {
-        "usageCount": {
-          "before": 12,
-          "after": 0
-        }
-      }
-    }
-  ],
+  "added": [],
+  "modified": [],
   "removedFromDataset": []
 }
