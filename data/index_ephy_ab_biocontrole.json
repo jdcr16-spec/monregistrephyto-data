@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T02:17:20.180290+00:00",
+  "generatedAt": "2026-12-30T02:19:34.200832+00:00",
   "source": "Données E-Phy - Anses",
-  "resource": "decisionamm-intrant-format-csv-20261223-utf8.zip",
-  "totalProducts": 17286,
+  "resource": "decisionamm-intrant-format-csv-20261230-utf8.zip",
+  "totalProducts": 17289,
   "abCount": 562,
   "biocontrolCount": 634,
   "products": [
@@ -27747,7 +27747,7 @@
       "ab": true,
       "biocontrol": true,
       "originAmm": "",
-      "usageCount": 15
+      "usageCount": 16
     },
     {
       "amm": "2200643",
@@ -113331,6 +113331,17 @@
       "usageCount": 2
     },
     {
+      "amm": "2260382",
+      "name": "FIAMBOYA",
+      "tradeNames": [],
+      "status": "",
+      "function": "Fongicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 9
+    },
+    {
       "amm": "8900737",
       "name": "FIDIS",
       "tradeNames": [],
@@ -120933,7 +120944,9 @@
     {
       "amm": "2150253",
       "name": "PRIAM TOP",
-      "tradeNames": [],
+      "tradeNames": [
+        "QORIVA"
+      ],
       "status": "",
       "function": "Fongicide",
       "ab": false,
@@ -155567,6 +155580,17 @@
       "usageCount": 2
     },
     {
+      "amm": "2260528",
+      "name": "PROFI PROCARB",
+      "tradeNames": [],
+      "status": "",
+      "function": "Herbicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 21
+    },
+    {
       "amm": "9900370",
       "name": "PROFUNDO",
       "tradeNames": [],
@@ -160912,6 +160936,17 @@
       "usageCount": 2
     },
     {
+      "amm": "2260661",
+      "name": "SUPERO 05 EC",
+      "tradeNames": [],
+      "status": "",
+      "function": "Herbicide",
+      "ab": false,
+      "biocontrol": false,
+      "originAmm": "",
+      "usageCount": 29
+    },
+    {
       "amm": "9400029",
       "name": "SUPERON DB",
       "tradeNames": [],
@@ -163984,7 +164019,10 @@
       "tradeNames": [
         "AGAVE",
         "GLYPHOGAN SPEED",
-        "PRATIKO SPEED"
+        "PRATIKO SPEED",
+        "GARANIC",
+        "PROLOGUE SPEED",
+        "TANHAO SPEED"
       ],
       "status": "",
       "function": "Herbicide",
@@ -167142,7 +167180,9 @@
     {
       "amm": "2150116",
       "name": "BELEM EV",
-      "tradeNames": [],
+      "tradeNames": [
+        "DAXTERRA"
+      ],
       "status": "",
       "function": "Insecticide",
       "ab": false,
