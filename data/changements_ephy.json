@@ -1,54 +1,9 @@
 {
-  "generatedAt": "2026-12-30T02:32:27.434238+00:00",
-  "addedCount": 3,
-  "modifiedCount": 1,
+  "generatedAt": "2026-12-31T02:33:37.181811+00:00",
+  "addedCount": 0,
+  "modifiedCount": 0,
   "removedCount": 0,
-  "added": [
-    {
-      "amm": "2260382",
-      "name": "FIAMBOYA",
-      "tradeNames": [],
-      "status": "",
-      "function": "Fongicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 9
-    },
-    {
-      "amm": "2260528",
-      "name": "PROFI PROCARB",
-      "tradeNames": [],
-      "status": "",
-      "function": "Herbicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 21
-    },
-    {
-      "amm": "2260661",
-      "name": "SUPERO 05 EC",
-      "tradeNames": [],
-      "status": "",
-      "function": "Herbicide",
-      "ab": false,
-      "biocontrol": false,
-      "originAmm": "",
-      "usageCount": 29
-    }
-  ],
-  "modified": [
-    {
-      "amm": "2200197",
-      "name": "BIOACT PRIME",
-      "changes": {
-        "usageCount": {
-          "before": 15,
-          "after": 16
-        }
-      }
-    }
-  ],
+  "added": [],
+  "modified": [],
   "removedFromDataset": []
 }
